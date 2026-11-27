@@ -1,4 +1,4 @@
-# unlocksaas-com
+# Unlock SaaS
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-unlocksaas-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://unlocksaas.com/
+Unlock SaaS provides a post‑launch, pre‑revenue SaaS toolkit and community. It offers a 7‑step playbook that turns an already‑shipped product into a verified paying customer within 60 days, or the customer does not pay. The service includes diagnostic assessment, cold‑email segmentation, and outcome‑gated verification, targeting founders seeking their first paying customer.
+
+**Areas:** SaaS · Startup · Playbook · Customer Acquisition · Founders
+
+## Unlock SaaS on APIs.io
+
+Everything profiled for Unlock SaaS is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unlocksaas-com/](https://apis.io/providers/unlocksaas-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Unlock SaaS Dataset API](https://apis.io/apis/unlocksaas-com/unlocksaas-com-dataset-api/) — The Dataset API from Unlock SaaS, for dataset.
+- [Unlock SaaS Diagnostic API](https://apis.io/apis/unlocksaas-com/unlocksaas-com-diagnostic-api/) — The Diagnostic API from Unlock SaaS, for diagnostic.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Unlock SaaS Agentic Access](https://apis.io/agentic-access/unlocksaas-com/unlocksaas-com-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [DatasetBundle](https://apis.io/schemas/unlocksaas-com/unlocksaas-com-dataset-bundle/)
+- [DiagnosticRequest](https://apis.io/schemas/unlocksaas-com/unlocksaas-com-diagnostic-request/)
+- [DiagnosticResponse](https://apis.io/schemas/unlocksaas-com/unlocksaas-com-diagnostic-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Unlocksaas Com Context](https://apis.io/jsonld/unlocksaas-com/unlocksaas-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Unlock SaaS Openapi Overlay](https://apis.io/overlays/unlocksaas-com/unlocksaas-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Unlock SaaS API Rules](https://apis.io/rules/unlocksaas-com/unlocksaas-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Unlock SaaS Domain Security](https://apis.io/security/unlocksaas-com/unlocksaas-com-domain-security/)
+- [Unlock SaaS Vulnerability Disclosure](https://apis.io/security/unlocksaas-com/unlocksaas-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Unlock SaaS Plans Pricing](https://apis.io/plans/unlocksaas-com/unlocksaas-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://unlocksaas.com/)
+- [Documentation](https://unlocksaas.com/category/docs)
+- [Getting started](https://unlocksaas.com/onboarding-pattern?utm_source=ai-search&utm_medium=llms-txt&utm_campaign=llms_corpus&utm_content=canonical)
+- [API reference](https://unlocksaas.com/llms.txt)
+- [Pricing](https://unlocksaas.com/pricing)
+- [Terms of service](https://unlocksaas.com/terms)
+- [Privacy policy](https://unlocksaas.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.3 |
+| Contract quality | 62.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 40.9 |
+
+**Agent readiness 41.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unlocksaas-com/](https://apis.io/providers/unlocksaas-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Unlock SaaS: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/unlocksaas-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
